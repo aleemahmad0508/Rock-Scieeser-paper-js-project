@@ -53,9 +53,9 @@ function showResult(result) {
 function showIcons(player, computer) {
     document.querySelector('.js-pick').innerHTML = `
         You
-        <img src="images/${player}.jpeg" style="height:80px">
+        <img src="../images/${player}.jpeg" style="height:80px">
         VS
-        <img src="images/${computer}.jpeg" style="height:80px">
+        <img src="../images/${computer}.jpeg" style="height:80px">
         Computer
     `;
 }
