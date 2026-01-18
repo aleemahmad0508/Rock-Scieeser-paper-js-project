@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="css/RSP2.css">
+</head>
+<body>
+
+<h1>Rock Scissors Paper Game</h1>
+
+<button onclick="playGame('rock')" class="rock-button">
+    <img class="rock-icon" src="images/rock.jpeg" alt="rock">
+</button>
+
+<button onclick="playGame('paper')" class="paper-button">
+    <img class="paper-icon" src="images/paper.jpeg" alt="paper">
+</button>
+
+<button onclick="playGame('scissors')" class="scissors-button">
+    <img class="scissors-icon" src="images/scissors.jpeg" alt="scissors">
+</button>
+
+<p class="js-result"></p>
+<p class="js-pick"></p>
+<p class="js-win"></p>
+
+<button onclick="resetScore()" class="reset">Reset Score</button>
+<button onclick="autoPlay()" class="auto">Autoplay</button>
+
+<script src="js/RSP2.js"></script>
+</body>
+</html>
